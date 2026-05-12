@@ -1,0 +1,13 @@
+name: sleep-workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  sleep:
+    runs-on: macos-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Sleep for 13000 seconds
+        run: sleep 13000
